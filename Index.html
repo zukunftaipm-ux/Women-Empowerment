@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUCCESS HUB | SATWIC MIND</title>
+  <style>
+    :root {
+      --primary: #2e7d32;
+      --primary-dark: #1b5e20;
+      --accent: #f57c00;
+      --bg: #f9fafb;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: var(--card); border-bottom: 1px solid #e5e7eb; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+    .logo { font-weight: 700; font-size: 1.25rem; color: var(--primary); }
+    nav a { margin-left: 1.25rem; text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.95rem; }
+    nav a:hover { color: var(--primary); }
+    .hero { background: linear-gradient(135deg, #1b5e20, #388e3c); color: #fff; text-align: center; padding: 4.5rem 5%; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 0.75rem; }
+    .hero p { max-width: 650px; margin: 0 auto 1.75rem; font-size: 1.05rem; opacity: 0.95; }
+    .btn { display: inline-block; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; margin: 0.35rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline { border: 2px solid #fff; color: #fff; }
+    section { padding: 3.5rem 5%; max-width: 1050px; margin: auto; }
+    h2 { font-size: 1.75rem; color: var(--primary-dark); margin-bottom: 1rem; text-align: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+    .card { background: var(--card); padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .card h3 { color: var(--primary); margin-bottom: 0.5rem; }
+    .donate-box { background: var(--card); border-top: 4px solid var(--accent); padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-top: 1.5rem; }
+    .donate-box p { margin-bottom: 0.5rem; color: var(--muted); }
+    .highlight { background: #ecfdf5; padding: 1rem; border-radius: 6px; margin: 1rem 0; font-family: monospace; font-size: 0.95rem; }
+    footer { background: #111827; color: #d1d5db; text-align: center; padding: 2rem 5%; font-size: 0.9rem; margin-top: 2rem; }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SuccesHub</div>
+    <nav>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#donate">Donate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Empowering Communities Through Education &amp; Care</h1>
+    <p>Supporting underserved students with school essentials and organizing local food and supply drives—built on transparency and volunteer action.</p>
+    <a href="#donate" class="btn btn-primary">Donate Now</a>
+    <a href="#contact" class="btn btn-outline">Volunteer With Us</a>
+  </div>
+
+  <section id="work">
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Education Support</h3>
+        <p>Providing durable school bags, stationery, and learning essentials to government school students so they can attend class with confidence.</p>
+      </div>
+      <div class="card">
+        <h3>Food &amp; Supply Drives</h3>
+        <p>Organizing regular community meal distributions and essential-supply kits for families and children in need.</p>
+      </div>
+      <div class="card">
+        <h3>Community Mentorship</h3>
+        <p>Running local encouragement programs and awareness initiatives to help youth stay motivated and build brighter futures.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+      <p>Our trust began with a simple belief: meaningful change starts locally when neighbors look out for one another. Led by dedicated volunteers and community members, we focus on practical, transparent initiatives that reach people directly.</p>
+      <p style="margin-top: 0.75rem;"><strong>Registration No:</strong> [Insert Reg. No.] &nbsp;|&nbsp; <strong>Location:</strong> Hyderabad, Telangana</p>
+    </div>
+  </section>
+
+  <section id="donate">
+    <h2>Support Our Cause</h2>
+    <div class="donate-box">
+      <p>Every contribution goes directly toward school supplies, meal ingredients, and essential kits for our drives.</p>
+      <div class="highlight">
+        <strong>UPI ID:</strong> [yourngo@bank]<br />
+        <strong>Account Name:</strong> [Official Trust Name]<br />
+        <strong>Bank &amp; Branch:</strong> [Bank Name, Branch]<br />
+        <strong>Account Number:</strong> [Account Number]<br />
+        <strong>IFSC Code:</strong> [IFSC Code]
+      </div>
+      <p><em>Tip: Replace the bracketed text above with your real details and add your UPI QR code image here.</em></p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p><strong>Vignan Foundation Trust</strong> | Email: <a href="mailto:contact@yourdomain.org">contact@yourdomain.org</a> | Hyderabad, Telangana</p>
+    <p style="margin-top: 0.5rem;">&copy; 2026 Vignan Foundation Trust. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
